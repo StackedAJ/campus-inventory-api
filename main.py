@@ -1,2 +1,3 @@
-print("Hello, World!")
-print("My first Python project!")
+print("Campus Inventory API")
+print("Project initialized successfully!")
+print("Learning Git and GitHub.")
